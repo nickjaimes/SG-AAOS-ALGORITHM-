@@ -185,3 +185,16 @@ AI ASSISTED OS ALGORITHMS – v1.0 (Blueprint Stage)
 By Nicolas E. Santiago
 Safeway Guardian – Saitama, Japan – 2025
 Powered by ChatGPT
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `aaos/`
+   - `__init__.py`
+   - `core/`
+2. `docs/`
+   - `AAOS_TRINITY_INTEGRATION.md`
+3. `examples/`
+   - `aaos_desktop_boost_demo.py`
+4. `gitignore`
