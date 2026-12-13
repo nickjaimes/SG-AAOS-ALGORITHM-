@@ -1,10 +1,5 @@
----
-
-## 🔧 2. Tiny Code Helper: TRINITY Adapter (Optional File)
-
-You can add a small helper in `aaos/core/trinity_adapter.py`:
-
-```python
+# 🔧 2. Tiny Code Helper: TRINITY Adapter (Optional File)
+# You can add a small helper in aaos/core/trinity_adapter.py:
 from aaos.core.policy_profiles import get_policy_profile
 from aaos.core.aaos_engine import AAOSEngine
 
@@ -34,7 +29,7 @@ class TrinityAAOSAdapter:
         return snapshot
 
 
-Then TRINITY side can simply call:
+# Then TRINITY side can simply call:
 
 adapter = TrinityAAOSAdapter(trinity_policy_source=get_trinity_policy)
 snapshot = adapter.run_tick()
