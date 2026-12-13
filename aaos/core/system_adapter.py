@@ -1,4 +1,4 @@
-(Concept only – real implementation will use psutil and OS commands)
+# (Concept only – real implementation will use psutil and OS commands)
 
 import psutil
 
